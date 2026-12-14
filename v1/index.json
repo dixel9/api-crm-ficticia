@@ -1,0 +1,36 @@
+{
+  "versao": "v1",
+  "dados_ficticios": true,
+  "recursos": [
+    {
+      "recurso": "clientes",
+      "total_registros": 20373,
+      "total_paginas": 1,
+      "endereco": "v1/clientes/{pagina}.json"
+    },
+    {
+      "recurso": "produtos",
+      "total_registros": 6,
+      "total_paginas": 1,
+      "endereco": "v1/produtos/{pagina}.json"
+    },
+    {
+      "recurso": "campanhas",
+      "total_registros": 69,
+      "total_paginas": 1,
+      "endereco": "v1/campanhas/{pagina}.json"
+    },
+    {
+      "recurso": "envios",
+      "total_registros": 364572,
+      "total_paginas": 15,
+      "endereco": "v1/envios/{pagina}.json"
+    },
+    {
+      "recurso": "contratacoes",
+      "total_registros": 2384,
+      "total_paginas": 1,
+      "endereco": "v1/contratacoes/{pagina}.json"
+    }
+  ]
+}

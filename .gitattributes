@@ -1,0 +1,2 @@
+# Mantém os dados exatamente como foram gerados
+*.json -text
